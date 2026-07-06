@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Profile Generator Form</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>User Profile Card Generator</h1>
+
+<form method="POST">
+
+<label>Full Name</label>
+
+<input
+type="text"
+name="name"
+required>
+
+<label>Short Bio</label>
+
+<textarea
+name="bio"
+required></textarea>
+
+<label>Image URL</label>
+
+<input
+type="text"
+name="image"
+required>
+
+<button type="submit">
+
+Submit Profile
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
